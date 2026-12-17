@@ -11,10 +11,10 @@ window.CORPORATE_AUDIO_DATA = {
   suites: {
     'roi-ai': {
       id: 'suite-roi-ai',
-      title: 'Suite 01 · ROI-AI',
-      src: 'audio/suite-roi-ai.mp3',
+      title: 'Suite 01 · Retorno de IA en Equipos',
+      src: 'audio/suite-roi-ai.mp3?v=2',
       script:
-        '[confident] ROI-AI es tu simulador de FinOps y arquitectura para apps y agentes de inteligencia artificial. [serious] Te permite medir el multiplicador oculto de tokens a treinta y seis meses, decidir si de verdad necesitas un agente y validar tu primer flujo en un sprint de cinco días.'
+        '[confident] Esta plataforma te permite calcular el retorno real de implementar inteligencia artificial en tus equipos antes de comprometer presupuesto. [serious] Mide el coste oculto de los tokens en flujos multi-paso a tres años, te ayuda a decidir si de verdad necesitas un agente y aterriza tu primer piloto en un sprint de cinco días.'
     },
     europa: {
       id: 'suite-europa',
@@ -44,9 +44,9 @@ window.CORPORATE_AUDIO_DATA = {
     suites: {
       id: 'metric-suites',
       title: 'Métrica · Suites activas',
-      src: 'audio/metric-suites.mp3',
+      src: 'audio/metric-suites.mp3?v=2',
       script:
-        '[confident] Cada suite cubre una pieza crítica de negocio: hoy tienes ROI-AI para finanzas y arquitectura, y Europa para cumplimiento del Reglamento de IA.'
+        '[confident] Cada plataforma resuelve un bloque crítico para tu empresa: una para calcular el retorno y la arquitectura de implementar inteligencia artificial en tus equipos, y otra para cumplir el Reglamento Europeo de Inteligencia Artificial.'
     },
     audios: {
       id: 'metric-audios',
