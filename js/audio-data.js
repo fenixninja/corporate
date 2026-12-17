@@ -50,7 +50,7 @@ window.CORPORATE_AUDIO_DATA = {
     },
     audios: {
       id: 'metric-audios',
-      title: 'Métrica · 118 Audios Voz Fenix',
+      title: 'Métrica · 118 Cápsulas de Audio',
       src: 'audio/metric-audios.mp3',
       script:
         '[warmly] Más de cien cápsulas narradas con mi propia voz y subtítulos en vivo para que dirección e ingeniería asienten cada concepto en segundos.'

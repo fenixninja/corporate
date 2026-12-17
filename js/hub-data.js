@@ -26,7 +26,7 @@ window.CORPORATE_HUB = {
         { label: 'Simulador', value: 'FinOps 36 meses + Payback' },
         { label: 'Ejecución', value: 'Sprint IA 5 días + Roadmap 30-60-90' },
         { label: 'Auditoría', value: 'Traza append-only + Matriz HITL' },
-        { label: 'Voz Fenix', value: '28 cápsulas hover-hold + Reel CC' }
+        { label: 'Audio', value: '74 cápsulas interactivas + CC' }
       ],
       highlights: [
         'Simulador FinOps a 36 meses con Model Routing, Prompt Caching y multiplicador agéntico.',
@@ -37,7 +37,7 @@ window.CORPORATE_HUB = {
         { label: 'Abrir ROI-AI ↗', url: 'https://roi-ai.corporate.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/ROI-AI', primary: false }
       ],
-      tags: ['ROI', 'FinOps', 'BUILD-LAUNCH-MANAGE', 'Sprint 5 días', 'HITL', 'Voz Fenix']
+      tags: ['ROI', 'FinOps', 'BUILD-LAUNCH-MANAGE', 'Sprint 5 días', 'HITL', 'Audio Briefing']
     },
     {
       id: 'europa',
@@ -55,7 +55,7 @@ window.CORPORATE_HUB = {
         { label: 'Contenido', value: '16 Módulos · Dual Legal / ML' },
         { label: 'Checklists', value: '508 medidas (12 Checklists AESIA)' },
         { label: 'Integración', value: 'Servidor eu-ai-act-mcp (7 tools)' },
-        { label: 'Voz Fenix', value: '33 cápsulas + Subtítulos Reel CC' }
+        { label: 'Audio', value: '33 cápsulas interactivas + CC' }
       ],
       highlights: [
         'Clasificador de Riesgo y Rol RIA (Art. 2, reclasificación Art. 25, FRIA) y Matriz de Riesgos 5×5 (Art. 9).',
@@ -68,7 +68,7 @@ window.CORPORATE_HUB = {
         { label: 'Puntos Ciegos ↗', url: 'https://europa.fenix.ninja/puntos-ciegos', primary: false },
         { label: 'Servidor MCP ↗', url: 'https://europa.fenix.ninja/herramientas/mcp', primary: false }
       ],
-      tags: ['EU AI Act', 'AESIA', 'RGPD', 'Checklists', 'eu-ai-act-mcp', 'Voz Fenix']
+      tags: ['EU AI Act', 'AESIA', 'RGPD', 'Checklists', 'eu-ai-act-mcp', 'Audio Briefing']
     }
   ],
 
