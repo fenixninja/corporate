@@ -39,5 +39,35 @@ window.CORPORATE_AUDIO_DATA = {
       script:
         '[confident] Conectar modelos con tu ERP o CRM sin perder el control exige arquitectura determinista. [softly] Aquí publicaremos planos de servidores eme ce pe empresariales con permisos por usuario y trazabilidad completa.'
     }
+  },
+  metrics: {
+    suites: {
+      id: 'metric-suites',
+      title: 'Métrica · Suites activas',
+      src: 'audio/metric-suites.mp3',
+      script:
+        '[confident] Cada suite cubre una pieza crítica de negocio: hoy tienes ROI-AI para finanzas y arquitectura, y Europa para cumplimiento del Reglamento de IA.'
+    },
+    audios: {
+      id: 'metric-audios',
+      title: 'Métrica · 118 Audios Voz Fenix',
+      src: 'audio/metric-audios.mp3',
+      script:
+        '[warmly] Más de cien cápsulas narradas con mi propia voz y subtítulos en vivo para que dirección e ingeniería asienten cada concepto en segundos.'
+    },
+    controls: {
+      id: 'metric-controls',
+      title: 'Métrica · 508+ Controles',
+      src: 'audio/metric-controls.mp3',
+      script:
+        '[confident] Más de quinientas medidas oficiales de AESIA combinadas con controles de FinOps, trazabilidad append-only y supervisión humana.'
+    },
+    privacy: {
+      id: 'metric-privacy',
+      title: 'Métrica · 0 bytes a terceros',
+      src: 'audio/metric-privacy.mp3',
+      script:
+        '[serious] Todos nuestros simuladores, checklists y clasificadores corren al cien por ciento en tu navegador. [softly] Ningún dato confidencial sale jamás de tu empresa.'
+    }
   }
 };

@@ -134,6 +134,15 @@
       { compact: false }
     );
   }
+  if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.metrics) {
+    document.querySelectorAll('.metric-box[data-metric-audio]').forEach((box) => {
+      const item = window.CORPORATE_AUDIO_DATA.metrics[box.dataset.metricAudio];
+      const slot = box.querySelector('.metric-audio-slot');
+      if (item && slot) {
+        window.CORP_AUDIO.mount(slot, item, { compact: true, hoverZoneEl: box });
+      }
+    });
+  }
 
   document.getElementById('hub-search')?.addEventListener('input', renderSuites);
   document.getElementById('metric-suites').textContent = String(HUB.suites.length);
