@@ -29,7 +29,21 @@ window.CORPORATE_AUDIO_DATA = {
       src: 'audio/suite-qualityops.mp3',
       script:
         '[serious] Cuando tus equipos generan código mucho más rápido con inteligencia artificial, el cuello de botella se mueve a pruebas y seguridad. [confident] QualityOps te da calculadoras de coste del ruido de alertas, matriz de responsabilidades de release, métricas de entrega y controles OWASP listos para producción.'
+    },
+    rag: {
+      id: 'suite-rag',
+      title: 'Suite 04 · Datos Vivos y Recuperación en Tiempo Real',
+      src: 'audio/suite-rag.mp3',
+      script:
+        '[curious] ¿Por qué tantos agentes corporativos alucinan con datos caducados o filtran documentos sin permiso? [confident] Esta plataforma cubre toda la capa de datos vivos: chunking, búsqueda híbrida, permisos en pre-filtro y el criterio honesto de cuándo necesitas streaming y cuándo te basta una base vectorial sencilla.'
     }
+  },
+  manifesto: {
+    id: 'hub-manifesto',
+    title: 'Manifiesto · 7 Principios de Ingeniería IA sin humo',
+    src: 'audio/hub-manifesto.mp3',
+    script:
+      '[warmly] La parte de magia la pone el unicornio... el resto es ingeniería. [confident] Nuestra cosmovisión se resume en siete principios: código determinista antes que agentes, cero datos a terceros siempre que sea posible, arquitectura abierta sin ataduras a un proveedor, auditoría fuera del modelo y validar el primer flujo en cinco días antes de comprometer grandes presupuestos. [softly] Si quieres aterrizar estos números en tu empresa, hablemos treinta minutos sin compromiso.'
   },
   upcoming: {
     'roadmap-security': {

@@ -639,3 +639,9 @@ h1, h2, h3 {
   border: 1px solid var(--border-accent);
 }
 .triage-main { flex: 1; min-width: 240px; }
+
+.manifesto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.6rem;
+}

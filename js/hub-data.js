@@ -98,6 +98,35 @@ window.CORPORATE_HUB = {
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/qualityops', primary: false }
       ],
       tags: ['QualityOps', 'QA IA', 'AppSec', 'DORA', 'OWASP LLM', 'RACI', 'Audio Briefing']
+    },
+    {
+      id: 'rag',
+      code: 'SUITE 04',
+      name: 'Streaming RAG & Datos Vivos',
+      subtitle: 'Arquitectura Abierta de Conocimiento en Tiempo Real para Agentes',
+      status: 'LIVE · PRODUCCIÓN',
+      domain: 'rag.corporate.fenix.ninja',
+      url: 'https://rag.corporate.fenix.ninja/',
+      repoUrl: 'https://github.com/fenixninja/rag',
+      categories: ['architecture', 'compliance'],
+      summary:
+        'De documentos estáticos y embeddings zombis a contexto vivo en producción: chunking y solapamiento, búsqueda híbrida (Denso + BM25 + RRF), caché semántica, presupuesto de latencia, evaluación RAGAS/Recall@K y permisos ACL en pre-filtro.',
+      specs: [
+        { label: 'Ingesta', value: 'CDC · Tombstones · Sin zombis' },
+        { label: 'Retrieval', value: 'Híbrido RRF + Caché Semántica' },
+        { label: 'Evaluación', value: 'RAGAS · Recall@K · OpenTelemetry' },
+        { label: 'Audio', value: '7 cápsulas interactivas + CC' }
+      ],
+      highlights: [
+        'Criterio pragmático cero humo: cuándo NO necesitas Kafka + Flink y cuándo el streaming en vivo sí paga la factura.',
+        'Laboratorios de Chunking/Overlap, Búsqueda Híbrida, Waterfall de latencia y Permission-Aware Pre-filtro vs. Post-filtro.',
+        '14 prompts operativos, 32 conceptos clave, quiz diagnóstico y plan pragmático de 90 días.'
+      ],
+      quickLinks: [
+        { label: 'Abrir Streaming RAG ↗', url: 'https://rag.corporate.fenix.ninja/', primary: true },
+        { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/rag', primary: false }
+      ],
+      tags: ['RAG', 'Data Streaming', 'Hybrid Search', 'RAGAS', 'ACL Pre-filter', 'OpenTelemetry']
     }
   ],
 

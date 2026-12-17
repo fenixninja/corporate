@@ -163,6 +163,10 @@
         first: { name: 'QualityOps 2026', url: 'https://qualityops.corporate.fenix.ninja/', why: 'Calcula el coste anual de falsos positivos y defectos, fija tu matriz RACI y activa Quality Gates.' },
         next: ['ROI-AI (traducir calidad a ahorro financiero)', 'Europa EU AI Act (trazas y Art. 14)']
       },
+      rag: {
+        first: { name: 'Streaming RAG & Datos Vivos', url: 'https://rag.corporate.fenix.ninja/', why: 'Diseña ingesta sin embeddings zombis, búsqueda híbrida RRF y permisos ACL en pre-filtro.' },
+        next: ['QualityOps 2026 (evaluación y CI/CD)', 'ROI-AI (FinOps y latencia vs. coste)']
+      },
       eu: {
         first: { name: 'Europa · EU AI Act', url: 'https://europa.fenix.ninja/herramientas', why: 'Clasifica tu nivel de riesgo y rol RIA en minutos, revisa los 12 checklists AESIA y conecta eu-ai-act-mcp.' },
         next: ['QualityOps 2026 (auditoría técnica y OWASP)', 'ROI-AI (business case y FinOps)']
@@ -184,6 +188,14 @@
   document.getElementById('triage-role')?.addEventListener('change', updateTriage);
   document.getElementById('triage-goal')?.addEventListener('change', updateTriage);
   updateTriage();
+
+  if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.manifesto) {
+    window.CORP_AUDIO.mount(
+      document.getElementById('manifesto-audio-slot'),
+      window.CORPORATE_AUDIO_DATA.manifesto,
+      { compact: false }
+    );
+  }
 
   document.getElementById('copy-mcp-btn')?.addEventListener('click', (e) => {
     const code = document.getElementById('mcp-snippet')?.textContent || '';
