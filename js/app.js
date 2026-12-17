@@ -185,6 +185,18 @@
   document.getElementById('triage-goal')?.addEventListener('change', updateTriage);
   updateTriage();
 
+  document.getElementById('copy-mcp-btn')?.addEventListener('click', (e) => {
+    const code = document.getElementById('mcp-snippet')?.textContent || '';
+    const btn = e.currentTarget;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = '¡Copiado!';
+        setTimeout(() => (btn.textContent = prev), 1500);
+      });
+    }
+  });
+
   renderFilters();
   renderSuites();
   renderUpcoming();

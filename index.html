@@ -29,6 +29,7 @@
         <a href="https://roi-ai.corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" class="btn">ROI-AI ↗</a>
         <a href="https://europa.fenix.ninja/" target="_blank" rel="noopener noreferrer" class="btn">Europa ↗</a>
         <a href="https://qualityops.corporate.fenix.ninja/" target="_blank" rel="noopener noreferrer" class="btn">QualityOps ↗</a>
+        <a href="https://github.com/fenixninja/corporate-ai-mcp" target="_blank" rel="noopener noreferrer" class="btn">MCP ↗</a>
         <a href="https://fenix.ninja/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">fenix.ninja ↗</a>
       </div>
     </div>
@@ -99,6 +100,28 @@
       <div id="suites-grid" class="suites-grid"></div>
     </section>
 
+    <section aria-label="Servidor MCP corporativo para tu IDE" class="triage-card" style="border-color:var(--border-accent);">
+      <div class="toolbar" style="margin-bottom:0.85rem;">
+        <div>
+          <span class="chip chip-accent" style="margin-bottom:0.45rem;">MCP Server · 100 % Local · 0 bytes out</span>
+          <h2 class="section-label" style="margin-bottom:0.2rem;">corporate-ai-mcp en tu IDE en 10 segundos</h2>
+          <p class="text-muted" style="font-size:0.82rem;">8 tools deterministas (FinOps ROI 36m, auditoría local de repos QualityOps, coste del ruido, DORA, RACI y trazas append-only) + 2 prompts + 2 resources para Cursor, Claude Desktop, VS Code y Antigravity.</p>
+        </div>
+        <div class="filter-row">
+          <button type="button" id="copy-mcp-btn" class="btn btn-accent">Copiar config MCP</button>
+          <a href="https://github.com/fenixninja/corporate-ai-mcp" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+        </div>
+      </div>
+      <pre id="mcp-snippet" class="mono" style="background:#08080A;border:1px solid var(--border);border-radius:10px;padding:0.9rem 1rem;font-size:0.75rem;color:var(--text);overflow-x:auto;line-height:1.5;">{
+  "mcpServers": {
+    "corporate-ai": {
+      "command": "npx",
+      "args": ["-y", "github:fenixninja/corporate-ai-mcp"]
+    }
+  }
+}</pre>
+    </section>
+
     <section aria-label="Próximas suites">
       <h2 class="section-label">Roadmap Corporate</h2>
       <div id="upcoming-grid" class="upcoming-grid"></div>
@@ -112,9 +135,9 @@
     </div>
   </footer>
 
-  <script src="js/hub-data.js?v=20261217f"></script>
+  <script src="js/hub-data.js?v=20261217g"></script>
   <script src="js/audio-data.js?v=20261217f"></script>
   <script src="js/audio-player.js?v=20261217f"></script>
-  <script src="js/app.js?v=20261217f"></script>
+  <script src="js/app.js?v=20261217g"></script>
 </body>
 </html>
