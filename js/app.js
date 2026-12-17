@@ -46,7 +46,7 @@
     grid.innerHTML = filtered
       .map(
         (s) => `
-        <article class="suite-card">
+        <article class="suite-card" data-suite-id="${s.id}" tabindex="0">
           <div>
             <div class="suite-head">
               <span class="chip chip-accent">${s.code}</span>
@@ -75,6 +75,7 @@
             <div class="tags-row">
               ${s.tags.map((t) => `<span class="chip">${t}</span>`).join('')}
             </div>
+            <div class="suite-audio-slot"></div>
           </div>
 
           <div class="actions-row">
@@ -88,6 +89,16 @@
         </article>`
       )
       .join('');
+
+    if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.suites) {
+      grid.querySelectorAll('.suite-card[data-suite-id]').forEach((card) => {
+        const audioItem = window.CORPORATE_AUDIO_DATA.suites[card.dataset.suiteId];
+        const slot = card.querySelector('.suite-audio-slot');
+        if (audioItem && slot) {
+          window.CORP_AUDIO.mount(slot, audioItem, { compact: true, hoverZoneEl: card });
+        }
+      });
+    }
   }
 
   function renderUpcoming() {
@@ -96,13 +107,32 @@
     el.innerHTML = HUB.upcoming
       .map(
         (u) => `
-        <div class="upcoming-card">
+        <div class="upcoming-card" data-up-id="${u.id}" tabindex="0">
           <span class="chip" style="align-self:flex-start;">${u.code}</span>
           <h3 style="font-size:0.95rem;">${u.name}</h3>
           <p class="text-muted" style="font-size:0.82rem;">${u.desc}</p>
+          <div class="up-audio-slot"></div>
         </div>`
       )
       .join('');
+
+    if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.upcoming) {
+      el.querySelectorAll('.upcoming-card[data-up-id]').forEach((card) => {
+        const audioItem = window.CORPORATE_AUDIO_DATA.upcoming[card.dataset.upId];
+        const slot = card.querySelector('.up-audio-slot');
+        if (audioItem && slot) {
+          window.CORP_AUDIO.mount(slot, audioItem, { compact: true, hoverZoneEl: card });
+        }
+      });
+    }
+  }
+
+  if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.hero) {
+    window.CORP_AUDIO.mount(
+      document.getElementById('hero-audio-slot'),
+      window.CORPORATE_AUDIO_DATA.hero,
+      { compact: false }
+    );
   }
 
   document.getElementById('hub-search')?.addEventListener('input', renderSuites);

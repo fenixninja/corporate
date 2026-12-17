@@ -1,0 +1,43 @@
+/* Guiones de voz Fenix (eleven_v4 + Audio Tags) para corporate.fenix.ninja */
+
+window.CORPORATE_AUDIO_DATA = {
+  hero: {
+    id: 'hub-hero',
+    title: 'Bienvenida · Hub Corporativo de Ingeniería IA',
+    src: 'audio/hub-hero.mp3',
+    script:
+      '[warmly] Bienvenido a corporate punto fénix punto ninja. [confident] Aquí reunimos nuestras suites ejecutivas y técnicas para llevar la inteligencia artificial de piloto aislado a producción rentable y auditable. [curious] ¿Quieres calcular tu retorno real antes de invertir, o blindar tu cumplimiento bajo la Ley de IA europea? [softly] Pasa el ratón o navega con teclado por cada plataforma para escuchar qué resuelve en segundos.'
+  },
+  suites: {
+    'roi-ai': {
+      id: 'suite-roi-ai',
+      title: 'Suite 01 · ROI-AI',
+      src: 'audio/suite-roi-ai.mp3',
+      script:
+        '[confident] ROI-AI es tu simulador de FinOps y arquitectura para apps y agentes de inteligencia artificial. [serious] Te permite medir el multiplicador oculto de tokens a treinta y seis meses, decidir si de verdad necesitas un agente y validar tu primer flujo en un sprint de cinco días.'
+    },
+    europa: {
+      id: 'suite-europa',
+      title: 'Suite 02 · EU AI Act (Europa)',
+      src: 'audio/suite-europa.mp3',
+      script:
+        '[confident] Europa es nuestra plataforma ciento por ciento local para dominar el Reglamento de Inteligencia Artificial de la Unión Europea. [warmly] Incluye el clasificador de riesgo, los doce checklists oficiales de AESIA, notificaciones legales y nuestro servidor eme ce pe directo en tu IDE.'
+    }
+  },
+  upcoming: {
+    'roadmap-security': {
+      id: 'roadmap-security',
+      title: 'Próximamente · Agent Security & Red Teaming',
+      src: 'audio/roadmap-security.mp3',
+      script:
+        '[dramatic] Antes de abrir un agente a usuarios reales hay que intentar romperlo. [confident] En esta próxima suite reuniremos baterías de prompt injection, pruebas de permisos delegados y validación de guardrails listas para producción.'
+    },
+    'roadmap-mcp': {
+      id: 'roadmap-mcp',
+      title: 'Próximamente · MCP Enterprise Blueprints',
+      src: 'audio/roadmap-mcp.mp3',
+      script:
+        '[confident] Conectar modelos con tu ERP o CRM sin perder el control exige arquitectura determinista. [softly] Aquí publicaremos planos de servidores eme ce pe empresariales con permisos por usuario y trazabilidad completa.'
+    }
+  }
+};

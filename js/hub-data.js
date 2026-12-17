@@ -74,11 +74,13 @@ window.CORPORATE_HUB = {
 
   upcoming: [
     {
+      id: 'roadmap-security',
       code: 'PRÓXIMAMENTE · 03',
       name: 'Agent Security & Red Teaming',
       desc: 'Baterías prácticas de prompt injection, evaluación de Confused Deputy y validación de guardrails antes de producción.'
     },
     {
+      id: 'roadmap-mcp',
       code: 'PRÓXIMAMENTE · 04',
       name: 'MCP Enterprise Blueprints',
       desc: 'Arquitecturas de referencia, servidores MCP deterministas y patrones de permisos delegados para ERP, CRM y datos internos.'
