@@ -69,21 +69,50 @@ window.CORPORATE_HUB = {
         { label: 'Servidor MCP ↗', url: 'https://europa.fenix.ninja/herramientas/mcp', primary: false }
       ],
       tags: ['EU AI Act', 'AESIA', 'RGPD', 'Checklists', 'eu-ai-act-mcp', 'Audio Briefing']
+    },
+    {
+      id: 'qualityops',
+      code: 'SUITE 03',
+      name: 'QualityOps 2026',
+      subtitle: 'Calidad de Software, QA Asistido por IA y Seguridad de Aplicaciones',
+      status: 'LIVE · PRODUCCIÓN',
+      domain: 'qualityops.corporate.fenix.ninja',
+      url: 'https://qualityops.corporate.fenix.ninja/',
+      repoUrl: 'https://github.com/fenixninja/qualityops',
+      categories: ['architecture', 'compliance', 'roi'],
+      summary:
+        'Radiografía y laboratorios operativos para equipos que generan código con IA: calcula el coste real del ruido de alertas y fuga de defectos, unifica QA y AppSec con matriz RACI editable, mide DORA y blinda tus pipelines frente a riesgos OWASP de código y agentes.',
+      specs: [
+        { label: 'Laboratorios', value: 'Coste ruido · Radar · DORA · Gates' },
+        { label: 'Seguridad IA', value: 'Matriz OWASP + Trazas append-only' },
+        { label: 'Contenido', value: '7 pestañas · 14 Prompts · 28 términos' },
+        { label: 'Audio', value: '11 cápsulas interactivas + CC' }
+      ],
+      highlights: [
+        'Lente de Rol Ejecutivo (CTO, QA Lead, CISO, Staff Dev), Waffle Chart 10×10 y flujo SDD/TDD en 5 pasos.',
+        'Calculadora anual del coste del ruido de alertas (49 % falsos positivos) y fuga de defectos a producción.',
+        'Matriz RACI editable de riesgo de release, evaluador DORA, 13 obstáculos de convergencia y quiz de dominio.'
+      ],
+      quickLinks: [
+        { label: 'Abrir QualityOps ↗', url: 'https://qualityops.corporate.fenix.ninja/', primary: true },
+        { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/qualityops', primary: false }
+      ],
+      tags: ['QualityOps', 'QA IA', 'AppSec', 'DORA', 'OWASP LLM', 'RACI', 'Audio Briefing']
     }
   ],
 
   upcoming: [
     {
       id: 'roadmap-security',
-      code: 'PRÓXIMAMENTE · 03',
-      name: 'Agent Security & Red Teaming',
-      desc: 'Baterías prácticas de prompt injection, evaluación de Confused Deputy y validación de guardrails antes de producción.'
+      code: 'PRÓXIMAMENTE · 04',
+      name: 'Data Readiness & Shadow AI',
+      desc: 'Diagnóstico de preparación de datos/permisos para RAG, eliminación de Shadow AI y plan de alfabetización (Art. 4 EU AI Act).'
     },
     {
       id: 'roadmap-mcp',
-      code: 'PRÓXIMAMENTE · 04',
-      name: 'MCP Enterprise Blueprints',
-      desc: 'Arquitecturas de referencia, servidores MCP deterministas y patrones de permisos delegados para ERP, CRM y datos internos.'
+      code: 'PRÓXIMAMENTE · 05',
+      name: 'Cloud vs. Local & MCP Enterprise',
+      desc: 'Decisión de soberanía de modelos (GPU propia vs. API con ZDR), contratación IA y blueprints de servidores MCP con permisos delegados.'
     }
   ]
 };

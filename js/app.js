@@ -147,6 +147,44 @@
   document.getElementById('hub-search')?.addEventListener('input', renderSuites);
   document.getElementById('metric-suites').textContent = String(HUB.suites.length);
 
+  // Triaje Ejecutivo 30s ("¿Por dónde empiezo?")
+  function updateTriage() {
+    const out = document.getElementById('triage-output');
+    if (!out) return;
+    const role = document.getElementById('triage-role')?.value || 'dir';
+    const goal = document.getElementById('triage-goal')?.value || 'roi';
+
+    const routes = {
+      roi: {
+        first: { name: 'ROI-AI', url: 'https://roi-ai.corporate.fenix.ninja/', why: 'Modela tu retorno a 36 meses, el coste real por tarea y lanza tu primer Sprint IA de 5 días.' },
+        next: ['QualityOps 2026 (blindar CI/CD)', 'Europa EU AI Act (clasificación legal)']
+      },
+      qual: {
+        first: { name: 'QualityOps 2026', url: 'https://qualityops.corporate.fenix.ninja/', why: 'Calcula el coste anual de falsos positivos y defectos, fija tu matriz RACI y activa Quality Gates.' },
+        next: ['ROI-AI (traducir calidad a ahorro financiero)', 'Europa EU AI Act (trazas y Art. 14)']
+      },
+      eu: {
+        first: { name: 'Europa · EU AI Act', url: 'https://europa.fenix.ninja/herramientas', why: 'Clasifica tu nivel de riesgo y rol RIA en minutos, revisa los 12 checklists AESIA y conecta eu-ai-act-mcp.' },
+        next: ['QualityOps 2026 (auditoría técnica y OWASP)', 'ROI-AI (business case y FinOps)']
+      }
+    };
+    const rec = routes[goal] || routes.roi;
+    const roleNote = role === 'dir' ? 'Enfoque Comité de Dirección' : role === 'cto' ? 'Enfoque Ingeniería & Seguridad' : 'Enfoque Legal & DPO';
+
+    out.innerHTML = `
+      <div class="triage-main">
+        <span class="chip chip-accent">${roleNote}</span>
+        <div style="font-weight:700;font-size:0.92rem;margin-top:0.35rem;">1º Empieza por <span class="text-accent">${rec.first.name}</span></div>
+        <p class="text-muted" style="font-size:0.8rem;margin-top:0.25rem;">${rec.first.why}</p>
+        <div class="mono" style="font-size:0.7rem;color:var(--text-subtle);margin-top:0.45rem;">Ruta sugerida después: ${rec.next.join(' → ')}</div>
+      </div>
+      <a href="${rec.first.url}" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Ir a ${rec.first.name} ↗</a>
+    `;
+  }
+  document.getElementById('triage-role')?.addEventListener('change', updateTriage);
+  document.getElementById('triage-goal')?.addEventListener('change', updateTriage);
+  updateTriage();
+
   renderFilters();
   renderSuites();
   renderUpcoming();

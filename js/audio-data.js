@@ -22,6 +22,13 @@ window.CORPORATE_AUDIO_DATA = {
       src: 'audio/suite-europa.mp3',
       script:
         '[confident] Europa es nuestra plataforma ciento por ciento local para dominar el Reglamento de Inteligencia Artificial de la Unión Europea. [warmly] Incluye el clasificador de riesgo, los doce checklists oficiales de AESIA, notificaciones legales y nuestro servidor eme ce pe directo en tu IDE.'
+    },
+    qualityops: {
+      id: 'suite-qualityops',
+      title: 'Suite 03 · QualityOps y Seguridad de Código IA',
+      src: 'audio/suite-qualityops.mp3',
+      script:
+        '[serious] Cuando tus equipos generan código mucho más rápido con inteligencia artificial, el cuello de botella se mueve a pruebas y seguridad. [confident] QualityOps te da calculadoras de coste del ruido de alertas, matriz de responsabilidades de release, métricas de entrega y controles OWASP listos para producción.'
     }
   },
   upcoming: {
