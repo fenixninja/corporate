@@ -84,20 +84,20 @@ window.CORPORATE_HUB = {
         'Radiografía y laboratorios operativos para equipos que generan código con IA: calcula el coste real del ruido de alertas y fuga de defectos, unifica QA y AppSec con matriz RACI editable, mide DORA y blinda tus pipelines frente a riesgos OWASP de código y agentes.',
       specs: [
         { label: 'Laboratorios', value: 'Coste ruido · Radar · DORA · Gates' },
-        { label: 'Seguridad IA', value: 'Matriz OWASP + Trazas append-only' },
+        { label: 'Seguridad IA', value: 'OWASP + Pentesting Agéntico 2026' },
         { label: 'Contenido', value: '7 pestañas · 14 Prompts · 28 términos' },
         { label: 'Audio', value: '11 cápsulas interactivas + CC' }
       ],
       highlights: [
         'Lente de Rol Ejecutivo (CTO, QA Lead, CISO, Staff Dev), Waffle Chart 10×10 y flujo SDD/TDD en 5 pasos.',
         'Calculadora anual del coste del ruido de alertas (49 % falsos positivos) y fuga de defectos a producción.',
-        'Matriz RACI editable de riesgo de release, evaluador DORA, 13 obstáculos de convergencia y quiz de dominio.'
+        'Módulo Pentesting Agéntico 2026 (PortSwigger, N=918): matriz 4 miedos del mercado vs. ingeniería real y evaluador CISO de 4 preguntas a proveedores.'
       ],
       quickLinks: [
         { label: 'Abrir QualityOps ↗', url: 'https://qualityops.corporate.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/qualityops', primary: false }
       ],
-      tags: ['QualityOps', 'QA IA', 'AppSec', 'DORA', 'OWASP LLM', 'RACI', 'Audio Briefing']
+      tags: ['QualityOps', 'QA IA', 'AppSec', 'Pentesting IA', 'DORA', 'OWASP LLM', 'RACI', 'Audio Briefing']
     },
     {
       id: 'rag',
