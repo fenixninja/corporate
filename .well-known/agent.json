@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "name": "corporate.fenix.ninja — Corporate Frontier AI Hub",
+  "author": {
+    "name": "Fénix Ríos Benítez",
+    "url": "https://fenix.ninja/",
+    "github": "https://github.com/fenixninja"
+  },
+  "description": "Executive and engineering hub connecting ROI-AI FinOps, QualityOps 2026 (Agentic AppSec), Streaming RAG (ACL pre-filtering), EU AI Act compliance, and the local-first corporate-ai-mcp server (0 bytes out).",
+  "llms_txt": "https://corporate.fenix.ninja/llms.txt",
+  "ecosystem_llms_txt": "https://fenix.ninja/llms.txt",
+  "mcp_server": {
+    "id": "corporate-ai-mcp",
+    "transport": "stdio",
+    "privacy": "local-first-zero-exfiltration",
+    "command": "npx -y github:fenixninja/corporate-ai-mcp",
+    "repository": "https://github.com/fenixninja/corporate-ai-mcp",
+    "capabilities": {
+      "tools": 10,
+      "prompts": 2,
+      "resources": 2
+    }
+  },
+  "suites": [
+    "https://roi-ai.fenix.ninja/",
+    "https://qualityops.fenix.ninja/",
+    "https://rag.fenix.ninja/",
+    "https://europa.fenix.ninja/"
+  ]
+}
