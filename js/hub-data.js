@@ -16,8 +16,8 @@ window.CORPORATE_HUB = {
       name: 'ROI-AI',
       subtitle: 'Plataforma Ejecutiva de ROI, FinOps y Arquitectura para Agentes',
       status: 'LIVE · PRODUCCIÓN',
-      domain: 'roi-ai.corporate.fenix.ninja',
-      url: 'https://roi-ai.corporate.fenix.ninja/',
+      domain: 'roi-ai.fenix.ninja',
+      url: 'https://roi-ai.fenix.ninja/',
       repoUrl: 'https://github.com/fenixninja/ROI-AI',
       categories: ['roi', 'architecture', 'compliance'],
       summary:
@@ -34,7 +34,7 @@ window.CORPORATE_HUB = {
         'Cartera editable de casos de uso con exportación CSV, 12 prompts de producción y glosario de 24 términos.'
       ],
       quickLinks: [
-        { label: 'Abrir ROI-AI ↗', url: 'https://roi-ai.corporate.fenix.ninja/', primary: true },
+        { label: 'Abrir ROI-AI ↗', url: 'https://roi-ai.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/ROI-AI', primary: false }
       ],
       tags: ['ROI', 'FinOps', 'BUILD-LAUNCH-MANAGE', 'Sprint 5 días', 'HITL', 'Audio Briefing']
@@ -76,8 +76,8 @@ window.CORPORATE_HUB = {
       name: 'QualityOps 2026',
       subtitle: 'Calidad de Software, QA Asistido por IA y Seguridad de Aplicaciones',
       status: 'LIVE · PRODUCCIÓN',
-      domain: 'qualityops.corporate.fenix.ninja',
-      url: 'https://qualityops.corporate.fenix.ninja/',
+      domain: 'qualityops.fenix.ninja',
+      url: 'https://qualityops.fenix.ninja/',
       repoUrl: 'https://github.com/fenixninja/qualityops',
       categories: ['architecture', 'compliance', 'roi'],
       summary:
@@ -94,7 +94,7 @@ window.CORPORATE_HUB = {
         'Módulo Pentesting Agéntico 2026 (PortSwigger, N=918): matriz 4 miedos del mercado vs. ingeniería real y evaluador CISO de 4 preguntas a proveedores.'
       ],
       quickLinks: [
-        { label: 'Abrir QualityOps ↗', url: 'https://qualityops.corporate.fenix.ninja/', primary: true },
+        { label: 'Abrir QualityOps ↗', url: 'https://qualityops.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/qualityops', primary: false }
       ],
       tags: ['QualityOps', 'QA IA', 'AppSec', 'Pentesting IA', 'DORA', 'OWASP LLM', 'RACI', 'Audio Briefing']
@@ -105,8 +105,8 @@ window.CORPORATE_HUB = {
       name: 'Streaming RAG & Datos Vivos',
       subtitle: 'Arquitectura Abierta de Conocimiento en Tiempo Real para Agentes',
       status: 'LIVE · PRODUCCIÓN',
-      domain: 'rag.corporate.fenix.ninja',
-      url: 'https://rag.corporate.fenix.ninja/',
+      domain: 'rag.fenix.ninja',
+      url: 'https://rag.fenix.ninja/',
       repoUrl: 'https://github.com/fenixninja/rag',
       categories: ['architecture', 'compliance'],
       summary:
@@ -123,7 +123,7 @@ window.CORPORATE_HUB = {
         '14 prompts operativos, 32 conceptos clave, quiz diagnóstico y plan pragmático de 90 días.'
       ],
       quickLinks: [
-        { label: 'Abrir Streaming RAG ↗', url: 'https://rag.corporate.fenix.ninja/', primary: true },
+        { label: 'Abrir Streaming RAG ↗', url: 'https://rag.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/rag', primary: false }
       ],
       tags: ['RAG', 'Data Streaming', 'Hybrid Search', 'RAGAS', 'ACL Pre-filter', 'OpenTelemetry']

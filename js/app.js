@@ -156,15 +156,15 @@
 
     const routes = {
       roi: {
-        first: { name: 'ROI-AI', url: 'https://roi-ai.corporate.fenix.ninja/', why: 'Modela tu retorno a 36 meses, el coste real por tarea y lanza tu primer Sprint IA de 5 días.' },
+        first: { name: 'ROI-AI', url: 'https://roi-ai.fenix.ninja/', why: 'Modela tu retorno a 36 meses, el coste real por tarea y lanza tu primer Sprint IA de 5 días.' },
         next: ['QualityOps 2026 (blindar CI/CD)', 'Europa EU AI Act (clasificación legal)']
       },
       qual: {
-        first: { name: 'QualityOps 2026', url: 'https://qualityops.corporate.fenix.ninja/', why: 'Calcula el coste anual de falsos positivos y defectos, fija tu matriz RACI y activa Quality Gates.' },
+        first: { name: 'QualityOps 2026', url: 'https://qualityops.fenix.ninja/', why: 'Calcula el coste anual de falsos positivos y defectos, fija tu matriz RACI y activa Quality Gates.' },
         next: ['ROI-AI (traducir calidad a ahorro financiero)', 'Europa EU AI Act (trazas y Art. 14)']
       },
       rag: {
-        first: { name: 'Streaming RAG & Datos Vivos', url: 'https://rag.corporate.fenix.ninja/', why: 'Diseña ingesta sin embeddings zombis, búsqueda híbrida RRF y permisos ACL en pre-filtro.' },
+        first: { name: 'Streaming RAG & Datos Vivos', url: 'https://rag.fenix.ninja/', why: 'Diseña ingesta sin embeddings zombis, búsqueda híbrida RRF y permisos ACL en pre-filtro.' },
         next: ['QualityOps 2026 (evaluación y CI/CD)', 'ROI-AI (FinOps y latencia vs. coste)']
       },
       eu: {
