@@ -1,0 +1,286 @@
+{
+  "text": "Antes de soltar un euro en agentes de moda, toca sacar la calculadora. Esta plataforma te enseña el retorno real de meter inteligencia artificial en tus equipos a tres años, incluyendo el coste oculto de cada paso intermedio. Y si de verdad necesitas un agente, aterrizas el primer piloto en cinco días sin quemar medio presupuesto.",
+  "duration": 19.28,
+  "words": [
+    {
+      "word": "Antes",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "word": "de",
+      "start": 0.4,
+      "end": 0.48
+    },
+    {
+      "word": "soltar",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "word": "un",
+      "start": 0.88,
+      "end": 0.96
+    },
+    {
+      "word": "euro",
+      "start": 1.0,
+      "end": 1.2
+    },
+    {
+      "word": "en",
+      "start": 1.24,
+      "end": 1.28
+    },
+    {
+      "word": "agentes",
+      "start": 1.44,
+      "end": 1.68
+    },
+    {
+      "word": "de",
+      "start": 1.76,
+      "end": 1.8
+    },
+    {
+      "word": "moda,",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "word": "toca",
+      "start": 2.4,
+      "end": 2.64
+    },
+    {
+      "word": "sacar",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "la",
+      "start": 3.12,
+      "end": 3.2
+    },
+    {
+      "word": "calculadora.",
+      "start": 3.36,
+      "end": 4.08
+    },
+    {
+      "word": "Esta",
+      "start": 4.52,
+      "end": 4.56
+    },
+    {
+      "word": "plataforma",
+      "start": 4.6,
+      "end": 5.12
+    },
+    {
+      "word": "te",
+      "start": 5.2,
+      "end": 5.28
+    },
+    {
+      "word": "enseña",
+      "start": 5.4,
+      "end": 5.6
+    },
+    {
+      "word": "el",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "word": "retorno",
+      "start": 6.0,
+      "end": 6.24
+    },
+    {
+      "word": "real",
+      "start": 6.4,
+      "end": 6.56
+    },
+    {
+      "word": "de",
+      "start": 6.6,
+      "end": 6.64
+    },
+    {
+      "word": "meter",
+      "start": 6.8,
+      "end": 6.96
+    },
+    {
+      "word": "inteligencia",
+      "start": 7.04,
+      "end": 7.52
+    },
+    {
+      "word": "artificial",
+      "start": 7.6,
+      "end": 8.08
+    },
+    {
+      "word": "en",
+      "start": 8.12,
+      "end": 8.16
+    },
+    {
+      "word": "tus",
+      "start": 8.24,
+      "end": 8.32
+    },
+    {
+      "word": "equipos",
+      "start": 8.4,
+      "end": 8.88
+    },
+    {
+      "word": "a",
+      "start": 8.96,
+      "end": 9.04
+    },
+    {
+      "word": "tres",
+      "start": 9.12,
+      "end": 9.36
+    },
+    {
+      "word": "años,",
+      "start": 9.44,
+      "end": 10.04
+    },
+    {
+      "word": "incluyendo",
+      "start": 10.08,
+      "end": 10.56
+    },
+    {
+      "word": "el",
+      "start": 10.6,
+      "end": 10.64
+    },
+    {
+      "word": "coste",
+      "start": 10.72,
+      "end": 10.92
+    },
+    {
+      "word": "oculto",
+      "start": 10.96,
+      "end": 11.32
+    },
+    {
+      "word": "de",
+      "start": 11.36,
+      "end": 11.52
+    },
+    {
+      "word": "cada",
+      "start": 11.56,
+      "end": 11.84
+    },
+    {
+      "word": "paso",
+      "start": 11.88,
+      "end": 12.0
+    },
+    {
+      "word": "intermedio.",
+      "start": 12.08,
+      "end": 13.051
+    },
+    {
+      "word": "Y",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "word": "si",
+      "start": 13.36,
+      "end": 13.44
+    },
+    {
+      "word": "de",
+      "start": 13.48,
+      "end": 13.52
+    },
+    {
+      "word": "verdad",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "word": "necesitas",
+      "start": 13.973,
+      "end": 14.4
+    },
+    {
+      "word": "un",
+      "start": 14.48,
+      "end": 14.52
+    },
+    {
+      "word": "agente,",
+      "start": 14.56,
+      "end": 15.24
+    },
+    {
+      "word": "aterrizas",
+      "start": 15.28,
+      "end": 15.76
+    },
+    {
+      "word": "el",
+      "start": 15.84,
+      "end": 15.92
+    },
+    {
+      "word": "primer",
+      "start": 16.08,
+      "end": 16.24
+    },
+    {
+      "word": "piloto",
+      "start": 16.293,
+      "end": 16.56
+    },
+    {
+      "word": "en",
+      "start": 16.68,
+      "end": 16.8
+    },
+    {
+      "word": "cinco",
+      "start": 16.92,
+      "end": 17.12
+    },
+    {
+      "word": "días",
+      "start": 17.2,
+      "end": 17.52
+    },
+    {
+      "word": "sin",
+      "start": 17.64,
+      "end": 17.76
+    },
+    {
+      "word": "quemar",
+      "start": 17.813,
+      "end": 18.08
+    },
+    {
+      "word": "medio",
+      "start": 18.16,
+      "end": 18.4
+    },
+    {
+      "word": "presupuesto.",
+      "start": 18.52,
+      "end": 19.28
+    }
+  ]
+}

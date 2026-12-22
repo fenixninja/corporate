@@ -1,0 +1,196 @@
+{
+  "text": "Antes de soltar un agente con clientes reales, hay que intentar romperlo nosotros primero. En esta próxima suite prepararemos trampas de instrucciones maliciosas, pruebas de permisos y defensas reales. Mejor que nos pille en laboratorio que en portada.",
+  "duration": 15.04,
+  "words": [
+    {
+      "word": "Antes",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "de",
+      "start": 0.48,
+      "end": 0.52
+    },
+    {
+      "word": "soltar",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "un",
+      "start": 0.92,
+      "end": 0.96
+    },
+    {
+      "word": "agente",
+      "start": 1.04,
+      "end": 1.36
+    },
+    {
+      "word": "con",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "word": "clientes",
+      "start": 1.84,
+      "end": 2.08
+    },
+    {
+      "word": "reales,",
+      "start": 2.16,
+      "end": 2.88
+    },
+    {
+      "word": "hay",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "word": "que",
+      "start": 3.12,
+      "end": 3.16
+    },
+    {
+      "word": "intentar",
+      "start": 3.2,
+      "end": 3.6
+    },
+    {
+      "word": "romperlo",
+      "start": 3.68,
+      "end": 4.24
+    },
+    {
+      "word": "nosotros",
+      "start": 4.36,
+      "end": 4.8
+    },
+    {
+      "word": "primero.",
+      "start": 4.88,
+      "end": 5.48
+    },
+    {
+      "word": "En",
+      "start": 5.813,
+      "end": 5.84
+    },
+    {
+      "word": "esta",
+      "start": 5.96,
+      "end": 6.08
+    },
+    {
+      "word": "próxima",
+      "start": 6.12,
+      "end": 6.48
+    },
+    {
+      "word": "suite",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "word": "prepararemos",
+      "start": 6.96,
+      "end": 7.52
+    },
+    {
+      "word": "trampas",
+      "start": 7.56,
+      "end": 7.84
+    },
+    {
+      "word": "de",
+      "start": 7.92,
+      "end": 7.96
+    },
+    {
+      "word": "instrucciones",
+      "start": 8.0,
+      "end": 8.56
+    },
+    {
+      "word": "maliciosas,",
+      "start": 8.64,
+      "end": 9.52
+    },
+    {
+      "word": "pruebas",
+      "start": 9.56,
+      "end": 9.84
+    },
+    {
+      "word": "de",
+      "start": 9.88,
+      "end": 9.92
+    },
+    {
+      "word": "permisos",
+      "start": 10.0,
+      "end": 10.56
+    },
+    {
+      "word": "y",
+      "start": 10.64,
+      "end": 10.72
+    },
+    {
+      "word": "defensas",
+      "start": 10.84,
+      "end": 11.28
+    },
+    {
+      "word": "reales.",
+      "start": 11.36,
+      "end": 11.92
+    },
+    {
+      "word": "Mejor",
+      "start": 12.48,
+      "end": 12.76
+    },
+    {
+      "word": "que",
+      "start": 12.8,
+      "end": 12.88
+    },
+    {
+      "word": "nos",
+      "start": 12.96,
+      "end": 13.04
+    },
+    {
+      "word": "pille",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "word": "en",
+      "start": 13.32,
+      "end": 13.36
+    },
+    {
+      "word": "laboratorio",
+      "start": 13.4,
+      "end": 14.0
+    },
+    {
+      "word": "que",
+      "start": 14.08,
+      "end": 14.16
+    },
+    {
+      "word": "en",
+      "start": 14.2,
+      "end": 14.24
+    },
+    {
+      "word": "portada.",
+      "start": 14.32,
+      "end": 15.04
+    }
+  ]
+}
