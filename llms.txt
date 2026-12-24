@@ -20,5 +20,6 @@
 
 ## Autoría y Ecosistema Principal
 - Autor: Fénix Ríos Benítez (`fenix.ninja`) — https://fenix.ninja/ ([llms.txt](https://fenix.ninja/llms.txt))
+- Guías técnicas por intención: [EU AI Act](https://fenix.ninja/eu-ai-act/) · [VERI*FACTU](https://fenix.ninja/verifactu/) · [Servidores MCP](https://fenix.ninja/mcp/) · [Streaming RAG](https://fenix.ninja/rag/) · [Agentes & QualityOps](https://fenix.ninja/agentes/)
 - GitHub: https://github.com/fenixninja
 - LinkedIn: https://linkedin.com/in/fenixbinario
