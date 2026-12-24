@@ -197,6 +197,34 @@
     );
   }
 
+  if (window.CORP_AUDIO && window.CORPORATE_AUDIO_DATA && window.CORPORATE_AUDIO_DATA.frontierMap) {
+    window.CORP_AUDIO.mount(
+      document.getElementById('frontier-audio-slot'),
+      window.CORPORATE_AUDIO_DATA.frontierMap,
+      { compact: true }
+    );
+  }
+
+  document.getElementById('copy-frontier-btn')?.addEventListener('click', (e) => {
+    const summary = [
+      'Frontier Firm 2026 — Stack Monolítico (Azure) vs. Arquitectura Modular Abierta (fenix.ninja)',
+      '1. Economía & ROI -> roi-ai.fenix.ninja (FinOps 36m + Sprint 5 días)',
+      '2. Datos Zero-Copy -> rag.fenix.ninja (ETL / Mirroring / Iceberg-Delta / CDC)',
+      '3. Capa Semántica -> rag.fenix.ninja (Constructor YAML / JSON-LD)',
+      '4. Operaciones IA -> qualityops.fenix.ninja (Quality Gates, DORA, RACI, OWASP LLM)',
+      '5. Gobernanza UE -> europa.fenix.ninja + eu-ai-act-mcp (508 medidas AESIA)',
+      '6. Contexto Externo -> geo.fenix.ninja + ai-discovery-mcp (SEO + AEO + GEO, 26 bots)'
+    ].join('\n');
+    const btn = e.currentTarget;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(summary).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = '¡Copiado!';
+        setTimeout(() => (btn.textContent = prev), 1500);
+      });
+    }
+  });
+
   document.getElementById('copy-mcp-btn')?.addEventListener('click', (e) => {
     const code = document.getElementById('mcp-snippet')?.textContent || '';
     const btn = e.currentTarget;

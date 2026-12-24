@@ -35,6 +35,15 @@
 - **Servidor MCP compañero:** `corporate-ai-mcp` (`npx -y github:fenixninja/corporate-ai-mcp`) — https://github.com/fenixninja/corporate-ai-mcp
 - **Autor:** Fénix Ríos Benítez (`https://fenix.ninja/` · `@fenixbinario` · Tarragona, España, UE)
 
+## Mapa Comparativo Frontier Firm 2026 (`#frontier-map` · Actualizado: 2026-12-23)
+1. **Economía y ROI** → `roi-ai.fenix.ninja` (FinOps 36m, Repeat Tax, Sprint 5 días)
+2. **Datos Zero-Copy / Lakehouse** → `rag.fenix.ninja` (ETL · Mirroring · Iceberg/Delta · CDC)
+3. **Capa Semántica / Ontologías** → `rag.fenix.ninja` (Constructor abierto YAML / JSON-LD)
+4. **Operaciones IA** → `qualityops.fenix.ninja` (Quality Gates, DORA, RACI, OWASP LLM)
+5. **Gobernanza y Soberanía UE** → `europa.fenix.ninja` + `eu-ai-act-mcp` (508 medidas AESIA)
+6. **Contexto Externo (SEO + AEO + GEO)** → `geo.fenix.ninja` + `ai-discovery-mcp` (5 tools, 26 bots)
+- **Pendiente / Roadmap:** `semantic-layer-mcp` (futuro servidor MCP de ontologías).
+
 ## Ecosistema Completo (`*.fenix.ninja`)
 - Hub Personal & CV: https://fenix.ninja/
 - Hub Corporativo: https://corporate.fenix.ninja/

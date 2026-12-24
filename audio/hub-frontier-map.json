@@ -1,0 +1,396 @@
+{
+  "text": "Los grandes de la nube ya te dicen cuáles son los seis problemas reales de dos mil veintiséis: retorno económico, datos sin duplicar, diccionario único de métricas, operación confiable, cumplimiento europeo y contexto claro. La diferencia es que ellos te venden una obra de meses y una factura fija de locura. Aquí despliegas cada capa por separado, con estándares abiertos y en días, sin casarte con ningún proveedor. Pásale este mapa a tu equipo directivo y me cuentas.",
+  "duration": 30.08,
+  "words": [
+    {
+      "word": "Los",
+      "start": 0.208,
+      "end": 0.24
+    },
+    {
+      "word": "grandes",
+      "start": 0.36,
+      "end": 0.56
+    },
+    {
+      "word": "de",
+      "start": 0.64,
+      "end": 0.68
+    },
+    {
+      "word": "la",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "word": "nube",
+      "start": 0.88,
+      "end": 1.2
+    },
+    {
+      "word": "ya",
+      "start": 1.28,
+      "end": 1.44
+    },
+    {
+      "word": "te",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "word": "dicen",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "word": "cuáles",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "word": "son",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "word": "los",
+      "start": 2.56,
+      "end": 2.72
+    },
+    {
+      "word": "seis",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "word": "problemas",
+      "start": 3.12,
+      "end": 3.6
+    },
+    {
+      "word": "reales",
+      "start": 3.68,
+      "end": 4.0
+    },
+    {
+      "word": "de",
+      "start": 4.08,
+      "end": 4.16
+    },
+    {
+      "word": "dos",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "word": "mil",
+      "start": 4.4,
+      "end": 4.48
+    },
+    {
+      "word": "veintiséis:",
+      "start": 4.56,
+      "end": 5.68
+    },
+    {
+      "word": "retorno",
+      "start": 5.76,
+      "end": 6.16
+    },
+    {
+      "word": "económico,",
+      "start": 6.2,
+      "end": 7.04
+    },
+    {
+      "word": "datos",
+      "start": 7.12,
+      "end": 7.44
+    },
+    {
+      "word": "sin",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "word": "duplicar,",
+      "start": 7.707,
+      "end": 8.48
+    },
+    {
+      "word": "diccionario",
+      "start": 8.56,
+      "end": 9.12
+    },
+    {
+      "word": "único",
+      "start": 9.2,
+      "end": 9.52
+    },
+    {
+      "word": "de",
+      "start": 9.56,
+      "end": 9.6
+    },
+    {
+      "word": "métricas,",
+      "start": 9.68,
+      "end": 10.4
+    },
+    {
+      "word": "operación",
+      "start": 10.52,
+      "end": 10.96
+    },
+    {
+      "word": "confiable,",
+      "start": 11.08,
+      "end": 11.92
+    },
+    {
+      "word": "cumplimiento",
+      "start": 12.04,
+      "end": 12.56
+    },
+    {
+      "word": "europeo",
+      "start": 12.6,
+      "end": 13.2
+    },
+    {
+      "word": "y",
+      "start": 13.28,
+      "end": 13.36
+    },
+    {
+      "word": "contexto",
+      "start": 13.44,
+      "end": 13.96
+    },
+    {
+      "word": "claro.",
+      "start": 14.0,
+      "end": 14.6
+    },
+    {
+      "word": "La",
+      "start": 14.947,
+      "end": 14.96
+    },
+    {
+      "word": "diferencia",
+      "start": 15.04,
+      "end": 15.6
+    },
+    {
+      "word": "es",
+      "start": 15.68,
+      "end": 15.84
+    },
+    {
+      "word": "que",
+      "start": 15.88,
+      "end": 15.92
+    },
+    {
+      "word": "ellos",
+      "start": 16.0,
+      "end": 16.16
+    },
+    {
+      "word": "te",
+      "start": 16.24,
+      "end": 16.32
+    },
+    {
+      "word": "venden",
+      "start": 16.427,
+      "end": 16.64
+    },
+    {
+      "word": "una",
+      "start": 16.72,
+      "end": 16.8
+    },
+    {
+      "word": "obra",
+      "start": 16.88,
+      "end": 17.12
+    },
+    {
+      "word": "de",
+      "start": 17.16,
+      "end": 17.2
+    },
+    {
+      "word": "meses",
+      "start": 17.28,
+      "end": 17.76
+    },
+    {
+      "word": "y",
+      "start": 17.8,
+      "end": 17.84
+    },
+    {
+      "word": "una",
+      "start": 17.92,
+      "end": 18.08
+    },
+    {
+      "word": "factura",
+      "start": 18.16,
+      "end": 18.56
+    },
+    {
+      "word": "fija",
+      "start": 18.64,
+      "end": 19.04
+    },
+    {
+      "word": "de",
+      "start": 19.08,
+      "end": 19.12
+    },
+    {
+      "word": "locura.",
+      "start": 19.2,
+      "end": 19.88
+    },
+    {
+      "word": "Aquí",
+      "start": 20.36,
+      "end": 20.48
+    },
+    {
+      "word": "despliegas",
+      "start": 20.56,
+      "end": 21.2
+    },
+    {
+      "word": "cada",
+      "start": 21.28,
+      "end": 21.44
+    },
+    {
+      "word": "capa",
+      "start": 21.52,
+      "end": 21.76
+    },
+    {
+      "word": "por",
+      "start": 21.84,
+      "end": 21.92
+    },
+    {
+      "word": "separado,",
+      "start": 22.0,
+      "end": 22.64
+    },
+    {
+      "word": "con",
+      "start": 22.72,
+      "end": 22.8
+    },
+    {
+      "word": "estándares",
+      "start": 22.88,
+      "end": 23.28
+    },
+    {
+      "word": "abiertos",
+      "start": 23.36,
+      "end": 23.92
+    },
+    {
+      "word": "y",
+      "start": 23.96,
+      "end": 24.0
+    },
+    {
+      "word": "en",
+      "start": 24.08,
+      "end": 24.24
+    },
+    {
+      "word": "días,",
+      "start": 24.28,
+      "end": 24.88
+    },
+    {
+      "word": "sin",
+      "start": 24.96,
+      "end": 25.04
+    },
+    {
+      "word": "casarte",
+      "start": 25.12,
+      "end": 25.44
+    },
+    {
+      "word": "con",
+      "start": 25.52,
+      "end": 25.68
+    },
+    {
+      "word": "ningún",
+      "start": 25.8,
+      "end": 26.0
+    },
+    {
+      "word": "proveedor.",
+      "start": 26.12,
+      "end": 26.84
+    },
+    {
+      "word": "Pásale",
+      "start": 27.187,
+      "end": 27.44
+    },
+    {
+      "word": "este",
+      "start": 27.56,
+      "end": 27.68
+    },
+    {
+      "word": "mapa",
+      "start": 27.76,
+      "end": 27.947
+    },
+    {
+      "word": "a",
+      "start": 27.973,
+      "end": 28.0
+    },
+    {
+      "word": "tu",
+      "start": 28.04,
+      "end": 28.08
+    },
+    {
+      "word": "equipo",
+      "start": 28.16,
+      "end": 28.4
+    },
+    {
+      "word": "directivo",
+      "start": 28.48,
+      "end": 28.96
+    },
+    {
+      "word": "y",
+      "start": 29.12,
+      "end": 29.2
+    },
+    {
+      "word": "me",
+      "start": 29.28,
+      "end": 29.36
+    },
+    {
+      "word": "cuentas.",
+      "start": 29.44,
+      "end": 30.08
+    }
+  ]
+}

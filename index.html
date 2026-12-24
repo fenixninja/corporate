@@ -93,12 +93,12 @@
       </p>
       <div class="metrics-grid">
         <div class="metric-box" data-metric-audio="suites" tabindex="0">
-          <div id="metric-suites" class="metric-val">4</div>
+          <div id="metric-suites" class="metric-val">5</div>
           <div class="metric-lbl">Suites activas en prod</div>
           <div class="metric-audio-slot"></div>
         </div>
         <div class="metric-box" data-metric-audio="audios" tabindex="0">
-          <div class="metric-val">144</div>
+          <div class="metric-val">147</div>
           <div class="metric-lbl">Cápsulas de audio</div>
           <div class="metric-audio-slot"></div>
         </div>
@@ -137,6 +137,69 @@
         </div>
       </div>
       <div id="triage-output" class="triage-out"></div>
+    </section>
+
+    <section id="frontier-map" aria-label="Mapa Frontier Firm vs. Stack Modular Abierto" class="triage-card" style="border-color:var(--border-accent);">
+      <div class="toolbar" style="margin-bottom:0.85rem;">
+        <div>
+          <span class="chip chip-accent" style="margin-bottom:0.45rem;">Comparativa 2026 · Sin Vendor Lock-in</span>
+          <h2 class="section-label" style="margin-bottom:0.2rem;">Frontier Firm: Stack Monolítico vs. Arquitectura Modular Abierta</h2>
+          <p class="text-muted" style="font-size:0.82rem;">Las 6 capas que Microsoft describe en <em>The Data Foundation of the Frontier Firm</em> (2026), resueltas por piezas abiertas y auditables que se despliegan en días.</p>
+        </div>
+        <button type="button" id="copy-frontier-btn" class="btn btn-accent">Copiar resumen</button>
+      </div>
+      <div id="frontier-audio-slot" style="margin-bottom:0.9rem;"></div>
+      <div class="table-wrap" style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.84rem;min-width:600px;">
+          <thead>
+            <tr style="border-bottom:1px solid var(--border-accent);text-align:left;font-family:var(--font-mono);font-size:0.72rem;text-transform:uppercase;color:var(--accent);">
+              <th style="padding:10px 8px;">Pilar Frontier Firm</th>
+              <th style="padding:10px 8px;">Enfoque Monolítico (Azure)</th>
+              <th style="padding:10px 8px;">Stack Modular Abierto (fenix.ninja)</th>
+              <th style="padding:10px 8px;">Suite / MCP Live</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:10px 8px;"><strong>Economía y ROI</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">Capacidad compartida &amp; on-demand</td>
+              <td style="padding:10px 8px;">FinOps 36 meses, Repeat Tax y Sprint 5 días</td>
+              <td style="padding:10px 8px;"><a href="https://roi-ai.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">roi-ai.fenix.ninja ↗</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:10px 8px;"><strong>Datos Zero-Copy</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">OneLake / Mirroring / Shortcuts</td>
+              <td style="padding:10px 8px;">Comparador ETL · Mirroring · Iceberg/Delta · CDC</td>
+              <td style="padding:10px 8px;"><a href="https://rag.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">rag.fenix.ninja ↗</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:10px 8px;"><strong>Capa Semántica</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">Fabric IQ &amp; ontologías internas</td>
+              <td style="padding:10px 8px;">Constructor abierto de métricas YAML / JSON-LD</td>
+              <td style="padding:10px 8px;"><a href="https://rag.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">rag.fenix.ninja ↗</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:10px 8px;"><strong>Operaciones IA</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">Microsoft Foundry (evals, routing)</td>
+              <td style="padding:10px 8px;">Quality Gates, DORA, RACI, OWASP LLM y juez local</td>
+              <td style="padding:10px 8px;"><a href="https://qualityops.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">qualityops.fenix.ninja ↗</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:10px 8px;"><strong>Gobernanza UE</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">Purview &amp; SQL Azure Local</td>
+              <td style="padding:10px 8px;">EU AI Act / AESIA (508 medidas) + trazas firmadas</td>
+              <td style="padding:10px 8px;"><a href="https://europa.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">europa.fenix.ninja ↗</a></td>
+            </tr>
+            <tr>
+              <td style="padding:10px 8px;"><strong>Contexto Externo</strong></td>
+              <td style="padding:10px 8px;color:var(--text-muted);">Solo contexto interno (ERP / BI)</td>
+              <td style="padding:10px 8px;">SEO + AEO + GEO, 26 bots, FAQPage y 5 tools MCP</td>
+              <td style="padding:10px 8px;"><a href="https://geo.fenix.ninja/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">geo.fenix.ninja ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-muted" style="font-size:0.78rem;margin-top:0.75rem;">Sin <em>vendor lock-in</em>. Cada capa funciona de forma independiente y puede desplegarse en días, no en trimestres.</p>
     </section>
 
     <section aria-label="Catálogo de suites corporativas">
@@ -202,10 +265,10 @@
     </div>
   </footer>
 
-  <script src="js/hub-data.js?v=20261221a"></script>
-  <script src="js/audio-data.js?v=20261218a"></script>
+  <script src="js/hub-data.js?v=20261223a"></script>
+  <script src="js/audio-data.js?v=20261223a"></script>
   <script src="js/audio-player.js?v=20261217f"></script>
-  <script src="js/app.js?v=20261221a"></script>
+  <script src="js/app.js?v=20261223a"></script>
   <script>
     (() => {
       const btn = document.getElementById('mobile-menu-btn');

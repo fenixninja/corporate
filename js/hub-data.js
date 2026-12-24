@@ -126,7 +126,36 @@ window.CORPORATE_HUB = {
         { label: 'Abrir Streaming RAG ↗', url: 'https://rag.fenix.ninja/', primary: true },
         { label: 'Repositorio GitHub ↗', url: 'https://github.com/fenixninja/rag', primary: false }
       ],
-      tags: ['RAG', 'Data Streaming', 'Hybrid Search', 'RAGAS', 'ACL Pre-filter', 'OpenTelemetry']
+      tags: ['RAG', 'Zero-Copy', 'Capa Semántica', 'Hybrid Search', 'RAGAS', 'ACL Pre-filter']
+    },
+    {
+      id: 'geo',
+      code: 'SUITE 05',
+      name: 'AI Discovery (SEO + AEO + GEO)',
+      subtitle: 'Visibilidad en Buscadores, Motores de Respuesta y Agentes IA',
+      status: 'LIVE · PRODUCCIÓN',
+      domain: 'geo.fenix.ninja',
+      url: 'https://geo.fenix.ninja/',
+      repoUrl: 'https://github.com/fenixninja/ai-discovery-guide',
+      categories: ['architecture', 'compliance'],
+      summary:
+        'Guía técnica interactiva y servidor ai-discovery-mcp (5 tools) para que buscadores (SEO), motores de respuesta (AEO) y LLMs (GEO) descubran y citen tu negocio sin bloqueos Cloudflare ni CSR vacío.',
+      specs: [
+        { label: 'Marco', value: 'SEO · AEO · GEO · B2A' },
+        { label: 'Rastreadores', value: '26 bots oficiales 2026' },
+        { label: 'MCP', value: 'ai-discovery-mcp (5 tools)' },
+        { label: 'Audio', value: '5 cápsulas interactivas + CC' }
+      ],
+      highlights: [
+        'Caso real Cloudflare + GitHub Pages (.well-known/agent.json, _config.yml, robots.txt de 26 bots).',
+        'Tool local audit_aeo_readiness (answer-first, H1→H3, tablas ≥3×3, max-snippet y FAQPage).',
+        'Regex GA4 AI Search Extended (<256 chars) y playbooks copiables para 8 plataformas.'
+      ],
+      quickLinks: [
+        { label: 'Abrir AI Discovery ↗', url: 'https://geo.fenix.ninja/', primary: true },
+        { label: 'Repositorio MCP ↗', url: 'https://github.com/fenixninja/ai-discovery-mcp', primary: false }
+      ],
+      tags: ['SEO', 'AEO', 'GEO', 'llms.txt', 'Cloudflare', 'MCP']
     }
   ],
 
@@ -142,6 +171,12 @@ window.CORPORATE_HUB = {
       code: 'PRÓXIMAMENTE · 05',
       name: 'Cloud vs. Local & MCP Enterprise',
       desc: 'Decisión de soberanía de modelos (GPU propia vs. API con ZDR), contratación IA y blueprints de servidores MCP con permisos delegados.'
+    },
+    {
+      id: 'roadmap-semantic-mcp',
+      code: 'PENDIENTE · BACKLOG',
+      name: 'Semantic Layer MCP (Ontologías)',
+      desc: 'Futuro servidor MCP para validar y servir contratos semánticos YAML/JSON-LD entre BI y agentes (en pendientes; el constructor web ya está live en rag.fenix.ninja).'
     }
   ]
 };

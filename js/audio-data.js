@@ -45,6 +45,13 @@ window.CORPORATE_AUDIO_DATA = {
     script:
       '[warmly] La parte de magia la pone el unicornio; el resto es ingeniería con cabeza. [confident] Nuestro credo cabe en siete ideas simples: código determinista antes que agentes, datos privados en casa siempre que se pueda, arquitectura abierta sin casarte con un proveedor y validar en cinco días antes de hacer locuras. [playful] Sin diapositivas eternas ni promesas vacías. [softly] Si quieres bajar esto a tierra en tu equipo, echamos treinta minutos de charla.'
   },
+  frontierMap: {
+    id: 'hub-frontier-map',
+    title: 'Frontier Firm · Monolito vs. Stack Modular Abierto',
+    src: 'audio/hub-frontier-map.mp3?v=1',
+    script:
+      '[warmly] Los grandes de la nube ya te dicen cuáles son los seis problemas reales de dos mil veintiséis: retorno económico, datos sin duplicar, diccionario único de métricas, operación confiable, cumplimiento europeo y contexto claro. [playful] La diferencia es que ellos te venden una obra de meses y una factura fija de locura. [confident] Aquí despliegas cada capa por separado, con estándares abiertos y en días, sin casarte con ningún proveedor. [softly] Pásale este mapa a tu equipo directivo y me cuentas.'
+  },
   upcoming: {
     'roadmap-security': {
       id: 'roadmap-security',
